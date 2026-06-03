@@ -1,0 +1,12 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+.page-section {
+  padding: 24px;
+}
+
+.stack-gap {
+  display: grid;
+  gap: 16px;
+}
